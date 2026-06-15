@@ -1,0 +1,22 @@
+Alex Student
+High School Junior | Machine Learning Enthusiast
+
+SUMMARY
+Motivated high school student with hands-on experience in Python, PyTorch, and NLP projects.
+Interested in applying machine learning to real-world problems and contributing to academic research.
+
+SKILLS
+Python, PyTorch, scikit-learn, pandas, numpy, NLP, computer vision, data analysis, Git
+
+PROJECTS
+- Built a sentiment analysis model on movie reviews using BERT fine-tuning (Python, Hugging Face)
+- Created an image classifier for plant disease detection using CNNs (PyTorch)
+- Developed a chatbot prototype with retrieval-augmented generation for school study guides
+
+EXPERIENCE
+- Science fair finalist: presented ML project on text classification
+- Completed online coursework in deep learning and statistics
+- Led school coding club workshop on introductory neural networks
+
+INTERESTS
+Machine learning, artificial intelligence, natural language processing, deep learning, AI ethics
